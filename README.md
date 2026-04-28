@@ -1,26 +1,15 @@
-# Datavergencia: Motor APU B2B
+# CotizaObra — Cotizador de Presupuestos para Construcción
 
-## Descripción
-Proyecto de ingeniería de datos enfocado en la automatización de presupuestos (APU - Análisis de Precios Unitarios) para el sector de la construcción. El objetivo es reducir el tiempo operativo de cotización mediante un pipeline ETL que procesa catálogos, realiza cálculos paramétricos y genera reportes automáticos.
+Herramienta de automatización de presupuestos para maestros de obra y contratistas, basada en el método APU (Análisis de Precios Unitarios). Calcula materiales, mano de obra, mermas y genera cotizaciones en PDF con pricing actualizado vía scraping de proveedores.
 
-## Estado del Proyecto: En Construcción (WIP)
-Actualmente, el sistema cuenta con:
-- **Pipeline ETL**: Conexión funcional entre catálogo (JSON) y motor de cálculo.
-- **Persistencia**: Registro de cotizaciones e insumos en base de datos SQLite (SQLAlchemy).
-- **Core Engine**: Motor de cálculo para cerámica con lógica de merma y mano de obra.
-- **Reporte**: Módulo de generación de PDF integrado.
+## ¿Qué hace?
+- **Motor APU**: Cálculo automático de insumos para proyectos de construcción (cerámica, pintura, instalaciones).
+- **Scraping de precios**: Captura automática de precios desde proveedores industriales.
+- **Generación de reportes**: PDF de cotización profesional listo para enviar al cliente.
+- **Persistencia**: Base de datos SQLite con historial de cotizaciones e insumos.
 
-## Stack Tecnológico
-- **Lenguaje**: Python 3.x
-- **ORM**: SQLAlchemy
-- **Automatización**: FastAPI (Configurado para futura exposición de API)
-- **Infraestructura**: Docker ready
-- **Data**: Pipeline S3 -> Python -> Google Sheets (Validado técnicamente)
-
-## Roadmap
-- [ ] Refactor del generador de reportes PDF.
-- [ ] Integración de scraping industrial para actualización dinámica de precios.
-- [ ] Despliegue de dashboard para analítica de ventas.
-
----
-*Proyecto desarrollado como parte de la validación técnica y transición profesional hacia la Ingeniería de Datos.*
+## Stack Técnico
+- **Backend**: Python, SQLAlchemy, FastAPI
+- **Data**: Pipeline ETL con scraping (BeautifulSoup/Selenium), procesamiento y almacenamiento
+- **Reportes**: Generación de PDF automatizada
+- **Infraestructura**: Docker-ready para despliegue
